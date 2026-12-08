@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Pilihan tiket Pestapora: 3 Day Pass, Daily Early Entry, dan Daily Pass.">
+  <title>Pestapora - Shop Tiket</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="css/shop.css" rel="stylesheet" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="pestapora-header sticky-top">
+    <nav class="navbar navbar-expand-md py-2 py-md-3">
+      <div class="container-fluid px-4 px-lg-5">
+        <a href="index.html" class="navbar-brand d-flex align-items-center">
+          <img src="assets/images/logo-navbar.png" alt="Logo Pestapora" class="pestapora-logo-img" />
+        </a>
+
+        <button class="navbar-toggler border-2 border-dark shadow-none bg-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav ms-auto gap-2 gap-md-3 align-items-md-center mt-2 mt-md-0">
+            <li class="nav-item"><a class="nav-link pestapora-link" href="index.html">HOME</a></li>
+            <li class="nav-item"><a class="nav-link pestapora-link" href="festival.html">FESTIVAL</a></li>
+            <li class="nav-item"><a class="nav-link pestapora-link active" href="shop.html">SHOP</a></li>
+            <li class="nav-item"><a class="nav-link pestapora-link" href="rundown.html">RUNDOWN</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- KONTEN SHOP -->
+  <main class="container pb-5">
+    <section class="shop-hero">
+      <div class="shop-title-pill">
+        <h1>TIKET PESTAPORA</h1>
+      </div>
+      <p class="shop-subtitle mb-3">3 DAY PASS • DAILY EARLY ENTRY • DAILY PASS</p>
+      <div class="shop-partner-pill">
+        Ada di <strong>LOKET.COM</strong> • Official Banking Partner: <strong>myBCA</strong>
+      </div>
+    </section>
+
+    <!-- PILIH HARI CEPAT -->
+    <section class="day-selector-bar mb-4">
+      <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+        <div class="fw-extrabold text-uppercase small">PILIH HARI UNTUK TIKET HARIAN:</div>
+        <div class="d-flex flex-wrap gap-2">
+          <button type="button" class="btn day-pill-btn active" data-day="DAY 1">DAY 1</button>
+          <button type="button" class="btn day-pill-btn" data-day="DAY 2">DAY 2</button>
+          <button type="button" class="btn day-pill-btn" data-day="DAY 3">DAY 3</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- DAFTAR HARGA TIKET -->
+    <section class="row g-4 mb-5">
+      <!-- 650K - 3 DAY PASS -->
+      <div class="col-12 col-md-4">
+        <div class="ticket-card card-3day p-4">
+          <div>
+            <span class="ticket-badge">FULL 3 HARI (DAY 1–3)</span>
+            <div class="ticket-price">650K</div>
+            <div><h2 class="ticket-name">3 DAY PASS</h2></div>
+            <p class="ticket-desc mb-3">
+              Akses masuk festival selama 3 hari penuh (Day 1, Day 2, &amp; Day 3) untuk menikmati seluruh rangkaian panggung.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="btn pestapora-btn w-100 add-ticket-btn"
+            data-id="3day-all"
+            data-name="3 DAY PASS (DAY 1–3)"
+            data-price="650000"
+          >
+            + TAMBAH 3 DAY PASS
+          </button>
+        </div>
+      </div>
+
+      <!-- 225K - DAILY EARLY ENTRY -->
+      <div class="col-12 col-md-4">
+        <div class="ticket-card card-early p-4">
+          <div>
+            <span class="ticket-badge">MASUK LEBIH AWAL</span>
+            <div class="ticket-price">225K</div>
+            <div><h2 class="ticket-name">DAILY EARLY ENTRY</h2></div>
+            <p class="ticket-desc mb-3">
+              Tiket harian khusus masuk lebih awal sesuai ketentuan jam early entry pada hari yang dipilih.
+            </p>
+            <label for="daySelectEarly" class="form-label small fw-extrabold text-uppercase mb-1">Pilih Hari:</label>
+            <select id="daySelectEarly" class="form-select card-day-select mb-3">
+              <option value="DAY 1" selected>DAY 1</option>
+              <option value="DAY 2">DAY 2</option>
+              <option value="DAY 3">DAY 3</option>
+            </select>
+          </div>
+          <button
+            type="button"
+            class="btn pestapora-btn w-100 add-ticket-btn"
+            data-id="early"
+            data-name="DAILY EARLY ENTRY"
+            data-price="225000"
+            data-select="daySelectEarly"
+          >
+            + TAMBAH TIKET
+          </button>
+        </div>
+      </div>
+
+      <!-- 300K - DAILY PASS -->
+      <div class="col-12 col-md-4">
+        <div class="ticket-card card-daily p-4">
+          <div>
+            <span class="ticket-badge">TIKET HARIAN</span>
+            <div class="ticket-price">300K</div>
+            <div><h2 class="ticket-name">DAILY PASS</h2></div>
+            <p class="ticket-desc mb-3">
+              Akses masuk harian untuk 1 hari festival sesuai hari yang kamu pilih.
+            </p>
+            <label for="daySelectDaily" class="form-label small fw-extrabold text-uppercase mb-1">Pilih Hari:</label>
+            <select id="daySelectDaily" class="form-select card-day-select mb-3">
+              <option value="DAY 1" selected>DAY 1</option>
+              <option value="DAY 2">DAY 2</option>
+              <option value="DAY 3">DAY 3</option>
+            </select>
+          </div>
+          <button
+            type="button"
+            class="btn pestapora-btn w-100 add-ticket-btn"
+            data-id="daily"
+            data-name="DAILY PASS"
+            data-price="300000"
+            data-select="daySelectDaily"
+          >
+            + TAMBAH TIKET
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RINGKASAN PILIHAN TIKET -->
+    <section class="cart-box">
+      <div class="cart-header-bar d-flex justify-content-between align-items-center">
+        <span>RINGKASAN TIKET KAMU</span>
+        <button type="button" id="clearCartBtn" class="btn btn-sm pestapora-btn-outline py-1 px-3">RESET</button>
+      </div>
+      <div class="p-4">
+        <div id="cartItems" class="mb-3 fw-bold">Belum ada tiket yang dipilih.</div>
+        <hr style="border-top: 2.5px dashed var(--pesta-ink); opacity: 0.4;" />
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+          <div>
+            <div class="small fw-extrabold text-uppercase">TOTAL SEMENTARA</div>
+            <div id="cartTotal" class="fs-2 fw-extrabold">Rp0</div>
+          </div>
+          <button type="button" id="checkoutBtn" class="btn pestapora-btn" disabled>
+            LANJUTKAN PEMESANAN
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL KONFIRMASI -->
+  <div class="modal fade" id="orderModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content pestapora-modal p-3">
+        <div class="modal-header border-0 pb-1">
+          <h2 class="modal-title fs-5 fw-extrabold text-uppercase">DATA PEMBELI &amp; PESANAN</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <div class="modal-body" id="orderSummaryBody"></div>
+        <div class="modal-footer border-0 pt-1">
+          <button type="button" class="btn pestapora-btn-outline" data-bs-dismiss="modal">TUTUP</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

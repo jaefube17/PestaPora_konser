@@ -1,0 +1,401 @@
+:root {
+  --pesta-pink: #ff5ca8;
+  --pesta-yellow: #ffe600;
+  --pesta-blue: #38b6ff;
+  --pesta-green: #7ed957;
+  --pesta-orange: #ff6b2b;
+  --pesta-cream: #fff8e7;
+  --pesta-ink: #1a1a1a;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--pesta-pink);
+  background-image: radial-gradient(rgba(255, 255, 255, 0.35) 2px, transparent 2px);
+  background-size: 24px 24px;
+  color: var(--pesta-ink);
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar Warna-Warni */
+.pestapora-header {
+  background-color: var(--pesta-yellow);
+  border-bottom: 3px solid var(--pesta-ink);
+  z-index: 1030;
+}
+
+.pestapora-logo-img {
+  height: 68px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.pestapora-link {
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  color: var(--pesta-ink) !important;
+  text-transform: uppercase;
+  padding: 6px 14px !important;
+  border-radius: 999px;
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.pestapora-link:hover {
+  background-color: var(--pesta-blue);
+  border-color: var(--pesta-ink);
+  transform: translateY(-2px);
+}
+
+.pestapora-link.active {
+  background-color: var(--pesta-pink);
+  color: #ffffff !important;
+  border-color: var(--pesta-ink);
+  box-shadow: 3px 3px 0 var(--pesta-ink);
+}
+
+/* Judul Halaman */
+.shop-hero {
+  padding: 42px 0 24px;
+  text-align: center;
+}
+
+.shop-title-pill {
+  display: inline-block;
+  background-color: var(--pesta-yellow);
+  border: 3px solid var(--pesta-ink);
+  box-shadow: 6px 6px 0 var(--pesta-ink);
+  padding: 10px 28px;
+  border-radius: 999px;
+  transform: rotate(-1.5deg);
+  margin-bottom: 14px;
+}
+
+.shop-hero h1 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: clamp(2rem, 5vw, 3.1rem);
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--pesta-orange);
+  -webkit-text-stroke: 1.5px var(--pesta-ink);
+  margin: 0;
+}
+
+.shop-subtitle {
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  color: #ffffff;
+  text-shadow: 2px 2px 0 var(--pesta-ink);
+}
+
+.shop-partner-pill {
+  display: inline-block;
+  background-color: var(--pesta-cream);
+  border: 2.5px solid var(--pesta-ink);
+  box-shadow: 4px 4px 0 var(--pesta-ink);
+  padding: 6px 16px;
+  border-radius: 14px;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+/* Bar Pemilih Hari Global */
+.day-selector-bar {
+  background-color: var(--pesta-cream);
+  border: 3px solid var(--pesta-ink);
+  border-radius: 20px;
+  box-shadow: 5px 5px 0 var(--pesta-ink);
+  padding: 14px 20px;
+}
+
+.day-pill-btn {
+  background-color: #ffffff;
+  color: var(--pesta-ink);
+  border: 2.5px solid var(--pesta-ink);
+  border-radius: 12px;
+  box-shadow: 3px 3px 0 var(--pesta-ink);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  padding: 8px 14px;
+  text-transform: uppercase;
+  transition: all 0.15s ease;
+}
+
+.day-pill-btn:hover {
+  background-color: var(--pesta-yellow);
+  transform: translate(-1px, -1px);
+}
+
+.day-pill-btn.active {
+  background-color: var(--pesta-blue);
+  color: var(--pesta-ink);
+}
+
+/* Kartu Tiket Warna-Warni */
+.ticket-card {
+  border: 3px solid var(--pesta-ink);
+  border-radius: 22px;
+  color: var(--pesta-ink);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 6px 6px 0 var(--pesta-ink);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ticket-card:hover {
+  transform: translate(-3px, -4px);
+  box-shadow: 9px 10px 0 var(--pesta-ink);
+}
+
+.card-3day {
+  background-color: var(--pesta-yellow);
+}
+
+.card-early {
+  background-color: var(--pesta-blue);
+}
+
+.card-daily {
+  background-color: var(--pesta-green);
+}
+
+.ticket-badge {
+  display: inline-block;
+  background-color: var(--pesta-cream);
+  color: var(--pesta-ink);
+  border: 2px solid var(--pesta-ink);
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  padding: 4px 12px;
+  text-transform: uppercase;
+}
+
+.ticket-price {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 14px 0 8px;
+  color: #ffffff;
+  -webkit-text-stroke: 2px var(--pesta-ink);
+  text-shadow: 3px 3px 0 var(--pesta-ink);
+}
+
+.ticket-name {
+  display: inline-block;
+  background-color: var(--pesta-cream);
+  border: 2px solid var(--pesta-ink);
+  padding: 4px 12px;
+  border-radius: 10px;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.ticket-desc {
+  font-size: 0.93rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.card-day-select {
+  background-color: var(--pesta-cream) !important;
+  color: var(--pesta-ink) !important;
+  border: 2.5px solid var(--pesta-ink) !important;
+  border-radius: 12px !important;
+  font-weight: 800 !important;
+  font-size: 0.85rem !important;
+  box-shadow: 3px 3px 0 var(--pesta-ink) !important;
+}
+
+/* Tombol Pop-Art */
+.pestapora-btn {
+  background-color: var(--pesta-orange);
+  color: #ffffff;
+  border: 2.5px solid var(--pesta-ink);
+  border-radius: 14px;
+  box-shadow: 4px 4px 0 var(--pesta-ink);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  padding: 11px 16px;
+  text-transform: uppercase;
+  transition: all 0.15s ease;
+}
+
+.pestapora-btn:hover:not(:disabled) {
+  background-color: var(--pesta-cream);
+  color: var(--pesta-ink);
+  border-color: var(--pesta-ink);
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--pesta-ink);
+}
+
+.pestapora-btn:disabled {
+  background-color: #d3c8b4;
+  color: #6c665c;
+  border-color: var(--pesta-ink);
+  box-shadow: none;
+  opacity: 0.85;
+}
+
+.pestapora-btn-outline {
+  background-color: var(--pesta-yellow);
+  color: var(--pesta-ink);
+  border: 2.5px solid var(--pesta-ink);
+  border-radius: 12px;
+  box-shadow: 3px 3px 0 var(--pesta-ink);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  padding: 8px 16px;
+  text-transform: uppercase;
+}
+
+.pestapora-btn-outline:hover {
+  background-color: var(--pesta-blue);
+  color: var(--pesta-ink);
+}
+
+/* Ringkasan Tiket */
+.cart-box {
+  background-color: var(--pesta-cream);
+  border: 3px solid var(--pesta-ink);
+  border-radius: 22px;
+  box-shadow: 6px 6px 0 var(--pesta-ink);
+  overflow: hidden;
+}
+
+.cart-header-bar {
+  background-color: var(--pesta-blue);
+  color: var(--pesta-ink);
+  border-bottom: 3px solid var(--pesta-ink);
+  padding: 14px 20px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+}
+
+.qty-btn {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  font-weight: 800;
+  border: 2px solid var(--pesta-ink);
+  background-color: var(--pesta-yellow);
+  color: var(--pesta-ink);
+  border-radius: 8px;
+  box-shadow: 2px 2px 0 var(--pesta-ink);
+}
+
+.qty-btn:hover {
+  background-color: var(--pesta-pink);
+  color: #ffffff;
+}
+
+.modal-content.pestapora-modal {
+  background-color: var(--pesta-cream);
+  color: var(--pesta-ink);
+  border: 3px solid var(--pesta-ink);
+  border-radius: 22px;
+  box-shadow: 8px 8px 0 var(--pesta-ink);
+}
+
+@media (max-width: 767.98px) {
+  .pestapora-logo-img {
+    height: 52px;
+  }
+
+  .ticket-price {
+    font-size: 2.1rem;
+  }
+}
+
+/* Validasi form pembeli */
+.card-day-select.is-invalid {
+  border-color: #dc3545 !important;
+}
+
+/* Pembayaran QRIS */
+.payment-box {
+  background-color: #ffffff;
+  border: 2.5px solid var(--pesta-ink);
+  border-radius: 16px;
+  box-shadow: 3px 3px 0 var(--pesta-ink);
+  padding: 14px;
+}
+
+.payment-qris-img {
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  border: 2px solid var(--pesta-ink);
+  border-radius: 10px;
+}
+
+.payment-check {
+  border: 2px solid var(--pesta-ink);
+}
+
+.payment-check:checked {
+  background-color: var(--pesta-orange);
+  border-color: var(--pesta-ink);
+}
+
+.payment-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: var(--pesta-cream);
+  border: 2.5px solid var(--pesta-ink);
+  border-radius: 12px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.payment-option small {
+  display: block;
+  font-weight: 600;
+  font-size: 0.75rem;
+}
+
+.payment-option:has(input:checked) {
+  background-color: var(--pesta-yellow);
+  box-shadow: 3px 3px 0 var(--pesta-ink);
+}
+
+.payment-option input {
+  accent-color: var(--pesta-orange);
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.payment-panel {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 2.5px dashed var(--pesta-ink);
+}
+
+.pay-number {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  word-break: break-all;
+}

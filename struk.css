@@ -1,0 +1,80 @@
+:root {
+  --pesta-pink: #ff5ca8;
+  --pesta-yellow: #ffe600;
+  --pesta-blue: #38b6ff;
+  --pesta-green: #7ed957;
+  --pesta-orange: #ff6b2b;
+  --pesta-cream: #fff8e7;
+  --pesta-ink: #1a1a1a;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--pesta-pink);
+  background-image: radial-gradient(rgba(255, 255, 255, 0.35) 2px, transparent 2px);
+  background-size: 24px 24px;
+  color: var(--pesta-ink);
+  margin: 0;
+}
+
+.pestapora-header { background-color: var(--pesta-yellow); border-bottom: 3px solid var(--pesta-ink); z-index: 1030; }
+.pestapora-logo-img { height: 68px; width: auto; object-fit: contain; display: block; }
+.pestapora-link {
+  font-size: 0.85rem; font-weight: 800; letter-spacing: 1.2px; color: var(--pesta-ink) !important;
+  text-transform: uppercase; padding: 6px 14px !important; border-radius: 999px;
+  border: 2px solid transparent; transition: all 0.2s ease;
+}
+.pestapora-link:hover { background-color: var(--pesta-blue); border-color: var(--pesta-ink); transform: translateY(-2px); }
+
+.pestapora-btn {
+  background-color: var(--pesta-orange); color: #fff; border: 2.5px solid var(--pesta-ink);
+  border-radius: 14px; box-shadow: 4px 4px 0 var(--pesta-ink); font-size: 0.82rem; font-weight: 800;
+  letter-spacing: 1px; padding: 11px 16px; text-transform: uppercase; transition: all 0.15s ease;
+}
+.pestapora-btn:hover { background-color: var(--pesta-cream); color: var(--pesta-ink); transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--pesta-ink); }
+.pestapora-btn-alt { background-color: var(--pesta-yellow); color: var(--pesta-ink); }
+
+.struk-title-pill {
+  display: inline-block; background-color: var(--pesta-yellow); border: 3px solid var(--pesta-ink);
+  box-shadow: 6px 6px 0 var(--pesta-ink); padding: 10px 28px; border-radius: 999px; transform: rotate(-1.5deg);
+}
+.struk-title-pill h1 {
+  font-family: 'Fredoka', sans-serif; font-size: clamp(1.8rem, 5vw, 2.8rem); font-weight: 700;
+  letter-spacing: 1.5px; text-transform: uppercase; color: var(--pesta-orange);
+  -webkit-text-stroke: 1.5px var(--pesta-ink); margin: 0;
+}
+
+/* Struk */
+.receipt {
+  max-width: 520px; margin: 0 auto; background: var(--pesta-cream); border: 3px solid var(--pesta-ink);
+  border-radius: 22px; box-shadow: 8px 8px 0 var(--pesta-ink); overflow: hidden;
+}
+.receipt-head { background: var(--pesta-blue); border-bottom: 3px dashed var(--pesta-ink); padding: 18px 22px; text-align: center; }
+.receipt-head .brand { font-family: 'Fredoka', sans-serif; font-size: 1.6rem; font-weight: 700; letter-spacing: 2px; margin: 0; }
+.receipt-body { padding: 20px 22px; }
+.receipt-meta { font-size: 0.88rem; font-weight: 700; }
+.receipt-meta span { display: block; font-size: 0.7rem; letter-spacing: 1px; text-transform: uppercase; opacity: 0.7; }
+.order-number { font-family: 'Fredoka', sans-serif; font-size: 1.4rem; letter-spacing: 1.5px; }
+.receipt-line { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-bottom: 2px dotted var(--pesta-ink); font-weight: 700; }
+.receipt-line small { display: block; font-weight: 600; opacity: 0.75; }
+.receipt-total { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; font-size: 1.3rem; font-weight: 800; }
+.receipt-qr { text-align: center; padding: 16px 22px 8px; border-top: 3px dashed var(--pesta-ink); }
+.receipt-qr svg { width: 140px; height: 140px; background: #fff; border: 3px solid var(--pesta-ink); border-radius: 8px; padding: 6px; }
+.receipt-note {
+  margin: 0; padding: 12px 22px 18px; text-align: center; font-size: 0.75rem; font-weight: 800;
+  letter-spacing: 0.8px; text-transform: uppercase;
+}
+.receipt-note.sim { background: var(--pesta-yellow); border-top: 3px solid var(--pesta-ink); padding: 10px 22px; }
+
+.empty-box {
+  max-width: 520px; margin: 0 auto; background: var(--pesta-cream); border: 3px solid var(--pesta-ink);
+  border-radius: 22px; box-shadow: 6px 6px 0 var(--pesta-ink); padding: 28px; text-align: center; font-weight: 700;
+}
+
+@media (max-width: 767.98px) { .pestapora-logo-img { height: 52px; } }
+
+@media print {
+  .pestapora-header, .no-print { display: none !important; }
+  body { background: #fff !important; }
+  .receipt { box-shadow: none; margin: 0 auto; }
+}

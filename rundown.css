@@ -1,0 +1,233 @@
+:root {
+  --run-bg: #7ed957;        /* Hijau limau sebagai warna utama Rundown */
+  --run-yellow: #ffe600;    /* Kuning cerah */
+  --run-coral: #ff6b4a;     /* Oranye coral */
+  --run-sky: #38b6ff;       /* Biru langit */
+  --run-lilac: #d8b4fe;     /* Ungu muda */
+  --run-cream: #fffdf5;     /* Krem terang */
+  --run-ink: #1a1a1a;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--run-bg);
+  background-image: radial-gradient(rgba(255, 255, 255, 0.35) 2px, transparent 2px);
+  background-size: 24px 24px;
+  color: var(--run-ink);
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.pestapora-header {
+  background-color: var(--run-yellow);
+  border-bottom: 3px solid var(--run-ink);
+  z-index: 1030;
+}
+
+.pestapora-logo-img {
+  height: 68px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.pestapora-link {
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  color: var(--run-ink) !important;
+  text-transform: uppercase;
+  padding: 6px 14px !important;
+  border-radius: 999px;
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.pestapora-link:hover {
+  background-color: var(--run-sky);
+  border-color: var(--run-ink);
+  transform: translateY(-2px);
+}
+
+.pestapora-link.active {
+  background-color: var(--run-coral);
+  color: #ffffff !important;
+  border-color: var(--run-ink);
+  box-shadow: 3px 3px 0 var(--run-ink);
+}
+
+/* Header Rundown */
+.rundown-hero {
+  padding: 40px 0 22px;
+  text-align: center;
+}
+
+.rundown-title-pill {
+  display: inline-block;
+  background-color: var(--run-yellow);
+  border: 3px solid var(--run-ink);
+  box-shadow: 6px 6px 0 var(--run-ink);
+  padding: 10px 30px;
+  border-radius: 999px;
+  transform: rotate(-1.2deg);
+  margin-bottom: 14px;
+}
+
+.rundown-hero h1 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: clamp(2rem, 5vw, 3.1rem);
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--run-coral);
+  -webkit-text-stroke: 1.5px var(--run-ink);
+  margin: 0;
+}
+
+.venue-pill {
+  display: inline-block;
+  background-color: var(--run-cream);
+  border: 2.5px solid var(--run-ink);
+  box-shadow: 4px 4px 0 var(--run-ink);
+  border-radius: 14px;
+  padding: 6px 16px;
+  font-size: 0.88rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+/* Filter & Search Bar */
+.filter-panel {
+  background-color: var(--run-cream);
+  border: 3px solid var(--run-ink);
+  border-radius: 20px;
+  box-shadow: 5px 5px 0 var(--run-ink);
+  padding: 16px 20px;
+}
+
+.filter-btn {
+  background-color: var(--run-cream);
+  color: var(--run-ink);
+  border: 2.5px solid var(--run-ink);
+  border-radius: 12px;
+  box-shadow: 3px 3px 0 var(--run-ink);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  padding: 8px 14px;
+  text-transform: uppercase;
+  transition: all 0.15s ease;
+}
+
+.filter-btn:hover {
+  background-color: var(--run-yellow);
+  transform: translate(-1px, -1px);
+}
+
+.filter-btn.active {
+  background-color: var(--run-coral);
+  color: #ffffff;
+}
+
+.search-input {
+  border: 2.5px solid var(--run-ink) !important;
+  border-radius: 12px !important;
+  background-color: #ffffff !important;
+  font-weight: 600;
+  box-shadow: 3px 3px 0 var(--run-ink) !important;
+}
+
+/* Kartu Hari */
+.day-section-card {
+  border: 3px solid var(--run-ink);
+  border-radius: 22px;
+  box-shadow: 6px 6px 0 var(--run-ink);
+  overflow: hidden;
+  height: 100%;
+  background-color: var(--run-cream);
+}
+
+.day-head-1 {
+  background-color: var(--run-yellow);
+  border-bottom: 3px solid var(--run-ink);
+  padding: 16px 20px;
+}
+
+.day-head-2 {
+  background-color: var(--run-sky);
+  border-bottom: 3px solid var(--run-ink);
+  padding: 16px 20px;
+}
+
+.day-head-3 {
+  background-color: var(--run-lilac);
+  border-bottom: 3px solid var(--run-ink);
+  padding: 16px 20px;
+}
+
+.artist-chip {
+  display: inline-block;
+  background-color: #ffffff;
+  color: var(--run-ink);
+  border: 2px solid var(--run-ink);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 2px 2px 0 var(--run-ink);
+  transition: transform 0.12s ease, background-color 0.12s ease;
+}
+
+.artist-chip:hover {
+  transform: translateY(-2px);
+  background-color: var(--run-yellow);
+}
+
+.artist-chip.picked {
+  background-color: var(--run-coral);
+  color: #ffffff;
+}
+
+/* Panel Lineup Pilihan */
+.fav-box {
+  background-color: var(--run-cream);
+  border: 3px solid var(--run-ink);
+  border-radius: 22px;
+  box-shadow: 6px 6px 0 var(--run-ink);
+  overflow: hidden;
+}
+
+.fav-header {
+  background-color: var(--run-yellow);
+  border-bottom: 3px solid var(--run-ink);
+  padding: 14px 20px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.pestapora-btn {
+  background-color: var(--run-coral);
+  color: #ffffff;
+  border: 2.5px solid var(--run-ink);
+  border-radius: 12px;
+  box-shadow: 3px 3px 0 var(--run-ink);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  padding: 8px 14px;
+  text-transform: uppercase;
+}
+
+.pestapora-btn:hover {
+  background-color: var(--run-yellow);
+  color: var(--run-ink);
+}
+
+@media (max-width: 767.98px) {
+  .pestapora-logo-img {
+    height: 52px;
+  }
+}

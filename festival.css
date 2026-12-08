@@ -1,0 +1,248 @@
+:root {
+  --fest-bg: #38b6ff;        /* Biru elektrik sebagai warna utama Festival */
+  --fest-purple: #c084fc;    /* Ungu cerah */
+  --fest-mint: #6ee7b7;      /* Hijau mint segar */
+  --fest-coral: #ff7b54;     /* Oranye coral */
+  --fest-yellow: #ffe600;    /* Kuning stabilo */
+  --fest-cream: #fffdf5;     /* Krem terang */
+  --fest-ink: #1a1a1a;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--fest-bg);
+  background-image: radial-gradient(rgba(255, 255, 255, 0.4) 2px, transparent 2px);
+  background-size: 24px 24px;
+  color: var(--fest-ink);
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.pestapora-header {
+  background-color: var(--fest-cream);
+  border-bottom: 3px solid var(--fest-ink);
+  z-index: 1030;
+}
+
+.pestapora-logo-img {
+  height: 68px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.pestapora-link {
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  color: var(--fest-ink) !important;
+  text-transform: uppercase;
+  padding: 6px 14px !important;
+  border-radius: 999px;
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.pestapora-link:hover {
+  background-color: var(--fest-yellow);
+  border-color: var(--fest-ink);
+  transform: translateY(-2px);
+}
+
+.pestapora-link.active {
+  background-color: var(--fest-bg);
+  color: #ffffff !important;
+  border-color: var(--fest-ink);
+  box-shadow: 3px 3px 0 var(--fest-ink);
+}
+
+/* Hero Festival */
+.festival-hero {
+  padding: 42px 0 24px;
+  text-align: center;
+}
+
+.festival-title-pill {
+  display: inline-block;
+  background-color: var(--fest-purple);
+  border: 3px solid var(--fest-ink);
+  box-shadow: 6px 6px 0 var(--fest-ink);
+  padding: 10px 32px;
+  border-radius: 999px;
+  transform: rotate(1.5deg);
+  margin-bottom: 14px;
+}
+
+.festival-hero h1 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: clamp(2rem, 5vw, 3.1rem);
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--fest-yellow);
+  -webkit-text-stroke: 1.5px var(--fest-ink);
+  margin: 0;
+}
+
+.festival-subtitle {
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 0.92rem;
+  color: #ffffff;
+  text-shadow: 2px 2px 0 var(--fest-ink);
+}
+
+.festival-desc-box {
+  background-color: var(--fest-cream);
+  border: 3px solid var(--fest-ink);
+  border-radius: 22px;
+  box-shadow: 6px 6px 0 var(--fest-ink);
+  max-width: 840px;
+  margin: 0 auto;
+  font-weight: 600;
+  line-height: 1.65;
+}
+
+/* Banner Highlight */
+.pop-banner {
+  background-color: var(--fest-yellow);
+  border: 3px solid var(--fest-ink);
+  border-radius: 22px;
+  box-shadow: 6px 6px 0 var(--fest-ink);
+  color: var(--fest-ink);
+}
+
+.pop-banner h2 {
+  font-family: 'Fredoka', sans-serif;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--fest-coral);
+  -webkit-text-stroke: 1.2px var(--fest-ink);
+  text-shadow: 2px 2px 0 var(--fest-ink);
+}
+
+/* Kartu Hari Festival */
+.day-card {
+  border: 3px solid var(--fest-ink);
+  border-radius: 22px;
+  color: var(--fest-ink);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 6px 6px 0 var(--fest-ink);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.day-card:hover {
+  transform: translate(-3px, -4px);
+  box-shadow: 9px 10px 0 var(--fest-ink);
+}
+
+.card-day1 {
+  background-color: var(--fest-purple);
+}
+
+.card-day2 {
+  background-color: var(--fest-mint);
+}
+
+.card-day3 {
+  background-color: var(--fest-coral);
+}
+
+.pop-badge {
+  display: inline-block;
+  background-color: var(--fest-cream);
+  color: var(--fest-ink);
+  border: 2px solid var(--fest-ink);
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  padding: 4px 12px;
+  text-transform: uppercase;
+}
+
+.pop-tag-title {
+  display: inline-block;
+  background-color: var(--fest-cream);
+  border: 2px solid var(--fest-ink);
+  border-radius: 10px;
+  padding: 4px 12px;
+  font-size: 1rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+/* Tombol & Panel Detail */
+.pestapora-btn {
+  background-color: var(--fest-ink);
+  color: var(--fest-yellow);
+  border: 2.5px solid var(--fest-ink);
+  border-radius: 14px;
+  box-shadow: 4px 4px 0 rgba(255, 255, 255, 0.7);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  padding: 10px 16px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+
+.pestapora-btn:hover {
+  background-color: var(--fest-cream);
+  color: var(--fest-ink);
+  border-color: var(--fest-ink);
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0 var(--fest-ink);
+}
+
+.pop-panel {
+  background-color: var(--fest-cream);
+  border: 3px solid var(--fest-ink);
+  border-radius: 22px;
+  box-shadow: 6px 6px 0 var(--fest-ink);
+  overflow: hidden;
+}
+
+.pop-panel-header {
+  background-color: var(--fest-purple);
+  border-bottom: 3px solid var(--fest-ink);
+  padding: 14px 20px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.accordion-item {
+  background-color: var(--fest-cream) !important;
+  border: 3px solid var(--fest-ink) !important;
+  border-radius: 16px !important;
+  box-shadow: 4px 4px 0 var(--fest-ink);
+  overflow: hidden;
+}
+
+.accordion-button {
+  background-color: var(--fest-mint) !important;
+  color: var(--fest-ink) !important;
+  font-weight: 800;
+  box-shadow: none !important;
+}
+
+.accordion-body {
+  background-color: var(--fest-cream);
+  color: var(--fest-ink);
+  font-weight: 600;
+  border-top: 2px solid var(--fest-ink);
+}
+
+@media (max-width: 767.98px) {
+  .pestapora-logo-img {
+    height: 52px;
+  }
+}
